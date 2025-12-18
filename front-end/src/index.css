@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Puedes añadir tus propios estilos personalizados aquí si es necesario,
+   pero la idea de Tailwind es minimizarlos */
+body {
+  font-family: 'Arial', sans-serif; /* Ejemplo de estilo global */
+}
+
